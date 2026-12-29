@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".idea/icon.png" width="256" height="256" alt="Foeniculum icon">
+
 # Foeniculum
 
 **A ModDevGradle companion plugin that slims and flattens nested jar-in-jar dependencies into a single layer.**

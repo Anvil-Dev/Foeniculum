@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".idea/icon.png" width="256" height="256" alt="茴香图标">
+
 # 茴香（Foeniculum）
 
 **一个 ModDevGradle 配套插件，把多层嵌套的 jar-in-jar 依赖瘦身并压平成一层。**

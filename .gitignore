@@ -12,7 +12,8 @@ out/
 *.hprof
 
 # IDE
-.idea/
+.idea/*
+!.idea/icon.png
 *.iml
 .vscode/
 .settings/
