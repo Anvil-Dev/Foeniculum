@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".idea/icon.png" width="256" height="256" alt="茴香图标">
+<img src="docs/icon.png" width="256" height="256" alt="茴香图标">
 
 # 茴香（Foeniculum）
 
